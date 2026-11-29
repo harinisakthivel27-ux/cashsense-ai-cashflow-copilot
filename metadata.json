@@ -1,0 +1,6 @@
+{
+  "name": "CashSense",
+  "description": "AI cash-flow copilot for freelancers: automatic categorization, forgotten subscription detection, 45-day cash-flow forecasting, and proactive shortfall nudges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
